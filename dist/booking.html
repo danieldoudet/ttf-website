@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light only">
+  <title>Booking | Schedule Your Session | The Tooth Fairy</title>
+  <meta name="description" content="Book a teeth whitening or cleaning session with The Tooth Fairy in East London.">
+  <meta name="theme-color" content="#58d9f4">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to Content</a>
+  <header class="site-header inner-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="The Tooth Fairy home"><img src="assets/logo.png" alt="The Tooth Fairy Teeth Whitening"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span></span></button>
+      <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="faq.html">FAQ</a>
+        <a data-enquiry-link href="https://console.thetoothfairytw.com/enquire?source=website">Enquiries</a>
+        <a href="policies.html">Policies</a>
+        <a class="button button-dark" href="#schedule">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Schedule your session</p>
+        <h1>Before You Book</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container booking-intro">
+        <img class="booking-photo reveal" src="assets/before-after.webp" alt="Before and after teeth whitening comparison with mouth guards.">
+        <div class="booking-copy copy-large reveal">
+          <p>Coffee stains? Soft drinks? Smokers, whoever - we’ve got a session for you:</p>
+          <ul>
+            <li><strong>90-minute session:</strong> Perfect for heavy staining, including from smoking or long-term build-up.</li>
+            <li><strong>60-minute session:</strong> Ideal for mild to moderate staining and those looking for visible results.</li>
+          </ul>
+          <p>We also offer teeth cleaning, which you can add to your booking via add-on, which is typically recommended before whitening for best results.</p>
+          <p>Coming with a plus one? Have a look at our discounted double sessions!</p>
+          <p><strong>Pay a 15% booking deposit securely through Stripe, then pay the remaining balance after your appointment. Free consultations require no payment.</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="schedule">
+      <div class="container">
+        <p class="eyebrow">Live availability</p>
+        <h2 class="section-title small">Schedule Appointment</h2>
+        <noscript><p>Please enable JavaScript to book, or call <a href="tel:+442045427461">020 4542 7461</a>.</p></noscript>
+        <div class="booking-frame-wrap">
+          <iframe src="booking-widget.html" title="Schedule an appointment with The Tooth Fairy" style="min-height:550px" loading="eager"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><p class="footer-heading">Explore</p><div class="footer-links"><a href="index.html">Home</a><a href="reviews.html">Reviews</a><a href="faq.html">FAQ</a><a href="policies.html">Policies</a></div></div>
+        <div><p class="footer-heading">Contact</p><div class="footer-links"><a data-enquiry-link href="https://console.thetoothfairytw.com/enquire?source=website">Enquiries</a><a href="tel:+442045427461">020 4542 7461</a><a href="https://uk.trustpilot.com/review/thetoothfairytw.com" rel="noreferrer">Trustpilot</a></div></div>
+      </div>
+      <div class="footer-bottom">© <span data-year></span> The Tooth Fairy. All rights reserved.</div>
+    </div>
+  </footer>
+  <script src="booking-embed.js" defer></script>
+</body>
+</html>

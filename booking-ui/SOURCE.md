@@ -1,0 +1,1 @@
+Public checkout source from danieldoudet/ttf-command-centre, commit 751310f1d2807a0d4940ef1805916bc581523552. The browser calls the existing public booking gateway. No application or Stripe secret keys are included. Run npm install and npm run build in this folder to rebuild.

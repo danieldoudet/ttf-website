@@ -1,0 +1,22 @@
+{
+  "name": "ttf-website-booking",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "lucide-react": "1.48.0",
+    "class-variance-authority": "0.7.1",
+    "cn": "0.4.0",
+    "radix-ui": "1.6.7",
+    "date-fns": "4.4.0",
+    "@date-fns/tz": "1.5.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
