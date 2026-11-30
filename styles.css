@@ -702,6 +702,20 @@ a {
   align-items: center;
 }
 
+.booking-page-image {
+  display: block;
+  max-width: 760px;
+  margin: 0 auto 34px;
+}
+
+.booking-page-image .booking-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
 .booking-photo {
   width: 100%;
   height: auto;
