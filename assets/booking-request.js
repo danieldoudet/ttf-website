@@ -1,4 +1,5 @@
 const API="https://lnyfpuigrwkthjhxetaw.supabase.co/functions/v1/ttf-acuity",root=document.getElementById("booking"),S={};
+if(window.parent!==window){const sendHeight=()=>window.parent.postMessage({type:"ttf.booking.height",height:Math.ceil(document.body.scrollHeight)},location.origin);new ResizeObserver(sendHeight).observe(document.body);window.addEventListener("load",sendHeight)}
 const today=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/London",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 const add=(d,n)=>{const x=new Date(d+"T12:00:00Z");x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
