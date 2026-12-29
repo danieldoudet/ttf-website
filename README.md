@@ -19,3 +19,7 @@ Source for https://thetoothfairytw.com (and www).
 - The booking widget only accepts https://thetoothfairytw.com and https://www.thetoothfairytw.com as parent origins.
 
 Do not commit business documents, customer data or credentials to this repository.
+
+## First-party Google Search attribution
+
+Use the monthly campaign URL, e.g. `https://thetoothfairytw.com/booking?utm_source=google&utm_medium=cpc&utm_campaign=ttf-search-2027-01`. Only a fixed-format shared campaign label is carried across same-origin pages and into the consultation widget. The customer may correct the suggested source; an authenticated one-time reservation proof is used to record the tag in the private Command Centre database. No GCLID, device fingerprint, advertising cookie, or clinical/payment data is sent to Google. Daily Google Ads clicks and spend are entered in Command Centre Insights. The booking still proceeds if measurement is temporarily unavailable.
