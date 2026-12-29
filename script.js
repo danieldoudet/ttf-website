@@ -67,3 +67,19 @@ document.querySelectorAll("[data-enquiry-link]").forEach((link) => {
   destination.searchParams.set("source", enquirySource);
   link.href = destination.href;
 });
+
+ // Only carry a shared campaign label through same-origin navigation. Never store click IDs or cookies.
+const adCampaignParams = new URLSearchParams(location.search);
+const adCampaign = adCampaignParams.get("utm_campaign");
+if(adCampaignParams.get("utm_source")==="google" && adCampaignParams.get("utm_medium")==="cpc" && /^ttf-search-20[0-9]{2}-(0[1-9]|1[0-2])$/.test(adCampaign??"")){
+  document.querySelectorAll("a[href]").forEach(link=>{
+    const href=link.getAttribute("href");
+    if(!href||href.startsWith("#"))return;
+    const destination=new URL(link.href,location.href);
+    if(destination.origin!==location.origin||!/^\/(?:index(?:\.html)?|book(?:ing)?(?:\.html)?|faq(?:\.html)?|reviews(?:\.html)?|policies(?:\.html)?)?\/?$/.test(destination.pathname))return;
+    destination.searchParams.set("utm_source","google");
+    destination.searchParams.set("utm_medium","cpc");
+    destination.searchParams.set("utm_campaign",adCampaign);
+    link.href=destination.href;
+  });
+}
