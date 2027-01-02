@@ -1253,6 +1253,3 @@ a {
   }
 }
 
-/* Keep the consultation form front and centre on the booking page. */
-.booking-page-section { padding: clamp(24px, 5vw, 56px) 0; }
-.booking-page-section .booking-page-image { margin: 34px auto 0; }
