@@ -16,6 +16,12 @@
     if (event.data?.type === 'ttf.booking.height' && Number.isFinite(event.data.height)) {
       frame.style.height = Math.min(16000, Math.max(550, Math.ceil(event.data.height) + 32)) + 'px';
     }
+    if (event.data?.type === 'ttf.booking.scroll' && Number.isFinite(event.data.top) && event.data.top >= 0 && event.data.top <= frame.clientHeight) {
+      const header = document.querySelector('.site-header');
+      const offset = (header?.getBoundingClientRect().height || 0) + 16;
+      const top = window.scrollY + frame.getBoundingClientRect().top + event.data.top - offset;
+      window.scrollTo({top: Math.max(0, top), behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+    }
     if (event.data?.type === 'ttf.booking.checkout' && typeof event.data.url === 'string' && /^https:\/\/checkout\.stripe\.com\//.test(event.data.url)) {
       window.location.assign(event.data.url);
     }
